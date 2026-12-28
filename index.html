@@ -1,27 +1,11 @@
 <!DOCTYPE html>
-<!--
-  ============================================================
-  ドラゴン太郎 釣りチャンネル 収益化サイト
-  ============================================================
-  カスタマイズが必要な箇所には [要編集] とコメントを付けています。
-  主な編集ポイント:
-    1. アフィリエイトリンク  … href="#affiliate" の箇所をご自身の
-       Amazonアソシエイト / 楽天アフィリエイトのURLに置き換えてください。
-    2. Google AdSenseコード … <!-- AdSenseコードをここに貼り付け --> の
-       箇所に発行されたコードを貼り付けてください(審査通過後)。
-    3. 実際の登録者数・動画本数 … [登録者数] [動画本数] を実数に置換。
-    4. noteのURL … https://note.com/doragontaro 部分を実際のURLに置換。
-    5. SNSリンク … Twitter(X)/Instagramの実際のURLを確認・更新してください。
-    6. YouTube最新動画は下記のプレイリスト埋め込みで自動更新されます
-       (チャンネルID: UC4RObMWGHLtFDkNdWZW61oA を使用)。
-  ============================================================
--->
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ドラゴン太郎 | 釣りYouTubeチャンネル公式サイト</title>
-<meta name="description" content="ドラゴン太郎の釣りYouTubeチャンネル公式サイト。最新動画、釣具レビュー、お役立ち情報を発信中。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>富士サーフ釣り情報・実釣記録｜ドラゴン太郎</title>
+<meta name="description" content="富士サーフのヒラメ・シーバス釣行記録、実際に使った釣具と波・潮の確認先。ドラゴン太郎が釣れた日も釣れなかった日も記録するサーフフィッシング情報サイト。">
+<meta name="theme-color" content="#0b3556">
 <style>
   :root{
     --navy:#0b3556;
@@ -250,193 +234,162 @@
     section{padding:64px 0;}
     .stats-bar{gap:32px;}
   }
+
+  html{scroll-padding-top:90px;}
+  a:focus-visible,button:focus-visible{outline:3px solid #e9a54d;outline-offset:4px;}
+  .hero .hero-sub{font-size:16px}
+  .hero .eyebrow{letter-spacing:.16em}
+  .hero .stat .num{font-size:26px}
+  .hero .stat .label{font-size:12px}
+  .log{background:var(--sand);}
+  .log-grid,.source-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .log-card{padding:24px;background:#fff;border:1px solid #e5ddcd;border-radius:var(--radius);box-shadow:var(--shadow);}
+  .log-date{font-size:14px;font-weight:700;color:var(--teal)}
+  .log-tag{display:inline-block;background:#e8f0ed;color:#18655c;font-size:12px;padding:3px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+  .log-tag.none{background:#eee8e1;color:#685748}
+  .log-card h3{font-size:20px;color:var(--navy);line-height:1.5}
+  .log-card p{margin:10px 0;font-size:15px}
+  .log-card .takeaway{border-top:1px solid #e5ddcd;padding-top:14px;color:#465766;font-size:14px}
+  .safety{background:#fff;}
+  .source-card{display:block;border:1px solid #dce3e5;border-radius:12px;padding:20px;background:#f5f9fa;transition:transform .2s;}
+  .source-card:hover{transform:translateY(-3px)}
+  .source-card strong{display:block;color:var(--navy);font-size:17px}
+  .source-card span{display:block;color:#536673;font-size:14px}
+  .safety-note{margin-top:22px;background:#f8eee8;border-left:4px solid #b75536;padding:18px 20px;border-radius:8px;}
+  .gear-card{background:#fff;}
+  .gear{background:#e9eee9}
+  .gear-thumb{height:88px;font-size:24px;letter-spacing:.1em}
+  .gear-link{display:none}
+  .channels{background:var(--navy-dark);color:white;text-align:center;padding:64px 0}
+  .channels h2{color:#fff}
+  .channels p{color:rgba(255,255,255,.82);max-width:600px;margin:0 auto 24px;}
+  .about-photo{aspect-ratio:5/3;background:linear-gradient(165deg,#cfdde2 0 38%,#5b8ea6 39% 50%,#1e5873 51% 72%,#e0d1b9 73%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+  .about-photo::before{content:"";position:absolute;bottom:48%;left:17%;width:66%;height:43%;background:#eef5f6;clip-path:polygon(50% 0,100% 100%,0 100%)}
+  .about-photo span{z-index:1;color:#fff;text-shadow:0 2px 4px #0b3556;font-weight:bold}
+  .nav-cta{white-space:nowrap}
+  @media(max-width:860px){.log-grid,.source-grid{grid-template-columns:1fr}.nav-inner{padding:14px 16px}.menu-toggle{display:block}nav ul{position:fixed;top:64px;left:0;right:0;background:var(--navy-dark);flex-direction:column;padding:20px 24px;gap:10px;transform:translateY(-140%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .25s,opacity .25s}nav ul.open{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto}.hero{padding:145px 0 85px}}
+  @media(max-width:640px){.container{padding:0 18px}.logo{font-size:18px}.hero h1{font-size:32px;line-height:1.5}.hero{padding:110px 0 85px}.section-title{font-size:27px}.nav-cta{display:inline-block}nav ul{visibility:hidden;pointer-events:none}nav ul.open{visibility:visible;pointer-events:auto}.stats-bar{gap:22px}.stat .num{font-size:22px}.stat .label{font-size:12px}.btn{padding:12px 20px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-
 <header>
   <div class="nav-inner">
-    <a class="logo" href="#top"><span class="emoji">🐉🎣</span> ドラゴン太郎</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="メニュー">☰</button>
-    <nav>
-      <ul id="navList">
-        <li><a href="#about">About</a></li>
-        <li><a href="#videos">動画</a></li>
-        <li><a href="#gear">釣具レビュー</a></li>
-        <li><a href="#note">ブログ</a></li>
-        <li><a href="#contact">お問い合わせ</a></li>
-        <li><a class="nav-cta" href="https://www.youtube.com/@doragontaro?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録</a></li>
-      </ul>
-    </nav>
+    <a class="logo" href="#top"><span class="emoji" aria-hidden="true">🎣</span> ドラゴン太郎</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navList">☰</button>
+    <nav aria-label="サイトナビゲーション"><ul id="navList">
+      <li><a href="#logs">釣行記録</a></li>
+      <li><a href="#sea">海況・安全</a></li>
+      <li><a href="#gear">釣具</a></li>
+      <li><a href="#videos">動画</a></li>
+      <li><a class="nav-cta" href="https://www.youtube.com/@doragontaro" target="_blank" rel="noopener">YouTube</a></li>
+    </ul></nav>
   </div>
 </header>
-
+<main>
 <section class="hero" id="top">
   <div class="container">
-    <span class="eyebrow">FISHING × YOUTUBE</span>
-    <h1>釣りの本気を、映像で。<br><span>ドラゴン太郎</span>の釣行記録</h1>
-    <p>渓流・堤防・オフショアまで — リアルな釣行動画とタックル情報をお届けする釣りチャンネルの公式サイトです。</p>
+    <span class="eyebrow">FUJI SURF JOURNAL</span>
+    <h1>富士サーフの釣りを、<br><span>一投ずつ</span>考える。</h1>
+    <p class="hero-sub">静岡・富士サーフを中心に、ヒラメやシーバスを狙う釣行の記録。実際の釣果、ルアーの使い分け、海況の確認先をまとめています。釣れた日も、釣れなかった日も。</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://www.youtube.com/@doragontaro" target="_blank" rel="noopener">▶ YouTubeを見る</a>
-      <a class="btn btn-outline" href="#gear">釣具レビューを見る</a>
+      <a class="btn btn-primary" href="#logs">最新の釣行記録を見る</a>
+      <a class="btn btn-outline" href="#sea">海況・安全情報</a>
     </div>
-    <div class="stats-bar">
-      <div class="stat"><div class="num">[登録者数]</div><div class="label">登録者数</div></div>
-      <div class="stat"><div class="num">[動画本数]</div><div class="label">投稿動画数</div></div>
-      <div class="stat"><div class="num">毎週更新</div><div class="label">更新頻度</div></div>
+    <div class="stats-bar" aria-label="掲載情報">
+      <div class="stat"><div class="num">45cm</div><div class="label">12月13日 確認釣果・ヒラメ</div></div>
+      <div class="stat"><div class="num">14/21/27g</div><div class="label">実釣で使ったワーム重量</div></div>
+      <div class="stat"><div class="num">12月28日</div><div class="label">このページの最新掲載釣行</div></div>
     </div>
   </div>
 </section>
-
-<section class="about" id="about">
-  <div class="container about-grid">
-    <div>
-      <span class="eyebrow">ABOUT</span>
-      <h2 class="section-title">ドラゴン太郎について</h2>
-      <p>釣り歴◯年、全国各地の釣り場を巡りながら等身大の釣行を発信しています。初心者にもわかりやすい実践的な内容を心がけ、釣果だけでなく「なぜ釣れたのか / なぜ釣れなかったのか」まで丁寧に解説するスタイルが特徴です。 <em>[プロフィール文章を編集してください]</em></p>
-      <ul>
-        <li>渓流・エサ釣り・ルアーフィッシングなど幅広いジャンルに対応</li>
-        <li>初心者向けのタックル選び・仕掛け解説</li>
-        <li>釣行の裏側やボツネタも配信するコミュニティ感</li>
-      </ul>
-      <a class="btn btn-primary" href="https://www.youtube.com/@doragontaro" target="_blank" rel="noopener">▶ チャンネルを見る</a>
-    </div>
-    <div class="about-photo">[プロフィール写真 / サムネイルを挿入]</div>
-  </div>
-</section>
-
-<section class="videos" id="videos">
+<section class="log" id="logs">
   <div class="container">
-    <span class="eyebrow">VIDEOS</span>
-    <h2 class="section-title">最新動画</h2>
-    <p class="section-sub">チャンネルの最新投稿を自動で表示しています。動画を投稿すると自動的にここに反映されます。</p>
-    <div class="video-embed-wrap">
-      <!-- チャンネルID: UC4RObMWGHLtFDkNdWZW61oA のアップロード一覧(UU+ID)を埋め込み。動画を投稿すると自動更新されます。 -->
-      <iframe src="https://www.youtube.com/embed/videoseries?list=UU4RObMWGHLtFDkNdWZW61oA" title="ドラゴン太郎 最新動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-    <div class="video-links">
-      <a class="btn btn-primary" href="https://www.youtube.com/@doragontaro/videos" target="_blank" rel="noopener">すべての動画を見る</a>
-      <a class="btn btn-outline" style="color:var(--navy);border-color:var(--navy);" href="https://www.youtube.com/@doragontaro/streams" target="_blank" rel="noopener">ライブ配信</a>
+    <span class="eyebrow">FIELD LOG</span>
+    <h2 class="section-title">富士サーフの実釣記録</h2>
+    <p class="section-sub">本人の釣行メモから選んだ記録です。地形や波の感触は現地での観察で、水深や流速の測定値ではありません。安全・環境保全のため詳細な立ち位置は掲載していません。</p>
+    <div class="log-grid">
+      <article class="log-card" id="log-20261228">
+        <p class="log-date"><time datetime="2026-12-28">2026年12月28日</time></p>
+        <span class="log-tag none">釣果なし</span>
+        <h3>冬の早朝、手前の底を無理に探らない</h3>
+        <p>04:30〜07:00。ハウル21gを使用。波は見た目には高くなかったものの、波足が長く、着底も普段より分かりにくい状況でした。手前に大きな石が多くあり、アタリはありませんでした。</p>
+        <p class="takeaway"><strong>次の検証：</strong>安全な場所と条件で、底を引きずらないレンジを試す。石の分布や水深は未測定です。</p>
+      </article>
+      <article class="log-card" id="log-20261216">
+        <p class="log-date"><time datetime="2026-12-16">2026年12月16日</time>・<time datetime="2026-12-17">17日</time></p>
+        <span class="log-tag none">釣果なし</span>
+        <h3>14gと27g、底の感触は同じではなかった</h3>
+        <p>16日は波風が穏やかで、27gは14gより巻き途中に底を擦る感触が早く出ました。移動後に14gを根掛かりで失い、翌日も同じ周辺でロストしました。</p>
+        <p class="takeaway"><strong>確認したいこと：</strong>別地点・別条件の観察を一つの比較実験とは扱わない。根掛かりが続く場所での再試験は避けます。</p>
+      </article>
+      <article class="log-card" id="log-20261213">
+        <p class="log-date"><time datetime="2026-12-13">2026年12月13日</time></p>
+        <span class="log-tag">ヒラメ 45cm</span>
+        <h3>ハウル27g、手前でヒットしたヒラメ</h3>
+        <p>7:30ごろ、波風はほぼなく、ビーチウォーカー ハウル27gのただ巻きで手前を通してヒット。新しいルナミス S100Mを使用しました。</p>
+        <p class="takeaway"><strong>記録から分かったこと：</strong>一匹の実績です。日の出前の時間帯や別の海況でも同じ釣り方が通用するかは、今後の検証課題です。</p>
+        <p><a href="https://www.youtube.com/@doragontaro/videos" target="_blank" rel="noopener" style="color:#0b3556;text-decoration:underline;font-weight:bold">YouTubeの釣行動画一覧 →</a></p>
+      </article>
     </div>
   </div>
 </section>
-
+<section class="safety" id="sea">
+  <div class="container">
+    <span class="eyebrow">BEFORE YOU GO</span>
+    <h2 class="section-title">出発前に見る海況・安全情報</h2>
+    <p class="section-sub">最新情報は次の公式サービスで確認してください。このページはリアルタイムの波高・潮位・警報を表示するものではありません。</p>
+    <div class="source-grid">
+      <a class="source-card" href="https://www.jma.go.jp/bosai/warning/" target="_blank" rel="noopener"><strong>気象庁｜警報・注意報 ↗</strong><span>静岡県東部の最新の警報・注意報を確認</span></a>
+      <a class="source-card" href="https://www.data.jma.go.jp/waveinf/tile/jp/index_guid.html" target="_blank" rel="noopener"><strong>気象庁｜沿岸波浪実況・予想図 ↗</strong><span>波高・周期の広域モデル。目の前の砂浜の実測とは異なります。</span></a>
+      <a class="source-card" href="https://sipos.pref.shizuoka.jp/smartphone/" target="_blank" rel="noopener"><strong>静岡県｜SIPOS-RADAR ↗</strong><span>波浪・気象情報。観測地点名と更新時刻を確認。</span></a>
+      <a class="source-card" href="https://www1.kaiho.mlit.go.jp/KAN3/kaisyo/kaikyo/suisan/index.cgi" target="_blank" rel="noopener"><strong>海上保安庁｜潮汐推算 ↗</strong><span>田子の浦の潮位を選択。推算値は沿岸流の観測値ではありません。</span></a>
+      <a class="source-card" href="https://www6.kaiho.mlit.go.jp/03kanku/shimizu/" target="_blank" rel="noopener"><strong>海上保安庁｜清水海上安全情報 ↗</strong><span>地域の海上安全情報。現地の規制・立入禁止表示を優先。</span></a>
+    </div>
+    <div class="safety-note"><strong>安全最優先。</strong> 暗くて波の到達範囲や退避経路が把握できないとき、うねりや長い波足があるときは無理に釣らない。ライフジャケットを着用し、警報・注意報・現地の規制を確認してください。</div>
+  </div>
+</section>
 <section class="gear" id="gear">
   <div class="container">
-    <span class="eyebrow">GEAR REVIEW</span>
-    <h2 class="section-title">動画で紹介した釣具</h2>
-    <p class="section-sub">動画内で使用・紹介しているおすすめタックルをまとめました。各カードのリンクから購入ページへ移動できます。</p>
-    <p class="disclosure">※本ページには広告・プロモーション(アフィリエイトリンク)が含まれます。リンク経由の購入により当チャンネルに紹介料が入る場合がありますが、価格に変動はありません。 [要編集:実際のリンク先に差し替えてください]</p>
+    <span class="eyebrow">GEAR NOTES</span>
+    <h2 class="section-title">実際に使っているタックル</h2>
+    <p class="section-sub">富士サーフでの個人の実釣記録です。使用感は本人の感想で、釣果や耐久性を保証するものではありません。</p>
     <div class="gear-grid">
-      <div class="gear-card">
-        <div class="gear-thumb">🎣</div>
-        <div class="gear-body">
-          <div class="gear-tag">ロッド</div>
-          <h3>動画で使用した釣り竿</h3>
-          <p>初心者から扱いやすい万能ロッド。使用感や選び方のポイントを動画で解説しています。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
-      <div class="gear-card">
-        <div class="gear-thumb">🌀</div>
-        <div class="gear-body">
-          <div class="gear-tag">リール</div>
-          <h3>おすすめスピニングリール</h3>
-          <p>コスパと耐久性のバランスが良く、実際の釣行でも愛用しているモデルです。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
-      <div class="gear-card">
-        <div class="gear-thumb">🪱</div>
-        <div class="gear-body">
-          <div class="gear-tag">ルアー・仕掛け</div>
-          <h3>釣果につながった仕掛け</h3>
-          <p>動画内で実際に釣果が出たルアー・仕掛けをピックアップして紹介しています。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
-      <div class="gear-card">
-        <div class="gear-thumb">🧵</div>
-        <div class="gear-body">
-          <div class="gear-tag">ライン</div>
-          <h3>状況別おすすめライン</h3>
-          <p>狙う魚種やフィールドに合わせたラインセレクトのコツを紹介しています。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
-      <div class="gear-card">
-        <div class="gear-thumb">🧊</div>
-        <div class="gear-body">
-          <div class="gear-tag">クーラーボックス</div>
-          <h3>釣行必携の保冷グッズ</h3>
-          <p>保冷力・携帯性ともに優れ、遠征釣行でも活躍するアイテムです。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
-      <div class="gear-card">
-        <div class="gear-thumb">🧥</div>
-        <div class="gear-body">
-          <div class="gear-tag">ウェア・小物</div>
-          <h3>快適な釣行をサポート</h3>
-          <p>動画で着用しているウェアや、あると便利な小物類をまとめました。</p>
-          <a class="gear-link" href="#affiliate" target="_blank" rel="noopener nofollow sponsored">商品を見る →</a>
-        </div>
-      </div>
+      <article class="gear-card"><div class="gear-thumb">ROD</div><div class="gear-body"><div class="gear-tag">ロッド</div><h3>シマノ 26 ルナミス S100M</h3><p>旧ディアルーナから交換。初回釣行で感度の向上と、掛けた後の曲がり方の違いを感じました。飛距離は体感では同程度でした。</p></div></article>
+      <article class="gear-card"><div class="gear-thumb">REEL</div><div class="gear-body"><div class="gear-tag">リール</div><h3>シマノ 24 ツインパワー 4000XG</h3><p>サーフ釣行で使用しているスピニングリール。使用後の手入れや巻き感も記録していきます。</p></div></article>
+      <article class="gear-card"><div class="gear-thumb">LURE</div><div class="gear-body"><div class="gear-tag">ワーム</div><h3>ビーチウォーカー ハウル 14g・21g・27g</h3><p>27gで45cmヒラメの実績あり。重量の違いによる底の感触と巻き方は、場所や海況も分けて検証します。</p></div></article>
     </div>
   </div>
 </section>
-
-<section class="ad-section">
-  <div class="container">
-    <span class="eyebrow">SPONSORED</span>
-    <div class="ad-slot">
-      <!-- ▼ Google AdSense審査通過後、発行された広告コードをここに貼り付けてください ▼ -->
-      広告スペース(Google AdSenseコード挿入エリア)
-      <!-- ▲ ここまで ▲ -->
-    </div>
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div><span class="eyebrow">ABOUT</span><h2 class="section-title">ドラゴン太郎の釣り</h2>
+    <p>富士サーフを中心に、ヒラメやシーバスを狙って釣行を続けています。釣れなかった日の条件も記録して、次の釣りに活かしていきます。</p>
+    <p>釣行の映像はYouTube、観察や検証の記録はこのサイトで発信します。</p></div>
+    <div class="about-photo" role="img" aria-label="富士山と海をイメージしたイラスト"><span>FUJI SURF</span></div>
   </div>
 </section>
-
-<section class="note-cta" id="note">
-  <div class="container">
-    <span class="eyebrow">BLOG</span>
-    <h2 class="section-title">note でもっと深く読む</h2>
-    <p class="section-sub">動画だけでは伝えきれない釣行の裏側、タックルインプレッション、釣り場攻略記事をnoteで発信しています。</p>
-    <div class="note-box">
-      <h3 style="margin-bottom:14px;">釣行記・ギア紹介記事を更新中</h3>
-      <p style="color:rgba(255,255,255,0.75);margin-bottom:24px;">動画の内容を文章でじっくり解説。写真や図解付きでより詳しく紹介しています。</p>
-      <a class="btn btn-primary" href="https://note.com/doragontaro" target="_blank" rel="noopener">note を読む →</a>
-    </div>
+<section class="videos" id="videos">
+  <div class="container"><span class="eyebrow">VIDEOS</span>
+    <h2 class="section-title">釣行を映像で見る</h2>
+    <p class="section-sub">ドラゴン太郎のYouTubeで釣行動画を公開しています。下のボタンからチャンネルの公開動画一覧を開けます。</p>
+    <div class="video-links"><a class="btn btn-primary" href="https://www.youtube.com/@doragontaro/videos" target="_blank" rel="noopener">▶ 公開動画一覧を見る</a>
+    <a class="btn btn-outline" style="color:var(--navy);border-color:var(--navy);" href="https://www.youtube.com/@doragontaro" target="_blank" rel="noopener">チャンネルへ</a></div>
   </div>
 </section>
-
-<section class="contact" id="contact">
-  <div class="container">
-    <span class="eyebrow">CONTACT</span>
-    <h2 class="section-title">お仕事のご相談・お問い合わせ</h2>
-    <p class="section-sub" style="margin-left:auto;margin-right:auto;">タイアップ・商品提供・取材のご依頼はこちらからお気軽にご連絡ください。</p>
-    <a class="btn btn-primary" href="mailto:contact@example.com">✉ メールで問い合わせる</a>
-    <div class="social-row">
-      <a href="https://twitter.com/doragontarou01" target="_blank" rel="noopener" aria-label="X (Twitter)">X</a>
-      <a href="https://www.instagram.com/doragontaroz/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
-      <a href="https://www.youtube.com/@doragontaro" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p>© 2026 ドラゴン太郎. All rights reserved.｜本サイトはAmazonアソシエイト等のアフィリエイトプログラムに参加しています。</p>
-    <p><a href="#top">ページトップへ戻る</a></p>
-  </div>
-</footer>
-
+<section class="channels" id="channels"><div class="container">
+  <h2 class="section-title">釣行記録をもっと見る</h2><p>実際の釣行結果から分かったことを、次の一投に。新しい記録が追加されたらこのサイトでも紹介します。</p>
+  <a class="btn btn-primary" href="#logs">釣行記録に戻る</a>
+</div></section>
+</main>
+<footer><div class="container"><p>© 2026 ドラゴン太郎｜掲載内容は個人の釣行記録・一般的な参考情報です。</p><p><a href="#top">ページトップへ戻る</a></p></div></footer>
 <script>
-  const toggle = document.getElementById('menuToggle');
-  const navList = document.getElementById('navList');
-  toggle.addEventListener('click', () => navList.classList.toggle('open'));
-  navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navList.classList.remove('open')));
+const toggle=document.getElementById('menuToggle');
+const navList=document.getElementById('navList');
+function setMenu(open){navList.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く')}
+toggle.addEventListener('click',()=>setMenu(!navList.classList.contains('open')));
+navList.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navList.classList.contains('open')){setMenu(false);toggle.focus()}});
 </script>
-
 </body>
 </html>
