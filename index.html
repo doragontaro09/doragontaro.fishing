@@ -270,6 +270,32 @@
   .nav-cta{white-space:nowrap}
   @media(max-width:860px){.log-grid,.source-grid{grid-template-columns:1fr}.nav-inner{padding:14px 16px}.menu-toggle{display:block}nav ul{position:fixed;top:64px;left:0;right:0;background:var(--navy-dark);flex-direction:column;padding:20px 24px;gap:10px;transform:translateY(-140%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .25s,opacity .25s}nav ul.open{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto}.hero{padding:145px 0 85px}}
   @media(max-width:640px){.container{padding:0 18px}.logo{font-size:18px}.hero h1{font-size:32px;line-height:1.5}.hero{padding:110px 0 85px}.section-title{font-size:27px}.nav-cta{display:inline-block}nav ul{visibility:hidden;pointer-events:none}nav ul.open{visibility:visible;pointer-events:auto}.stats-bar{gap:22px}.stat .num{font-size:22px}.stat .label{font-size:12px}.btn{padding:12px 20px}}
+  /* Mobile navigation and readable body-text: reviewed 2026-12-29 */
+  .section-sub{color:#4a5968}
+  .hero h1 .hero-first{color:inherit;white-space:nowrap}
+  .about-photo span{position:absolute;bottom:9%;background:#0b3556;color:white;padding:4px 12px;border-radius:999px;text-shadow:none}
+  .log-card p a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0}
+  @media(max-width:860px){
+    /* Accessible fallback: without JS all navigation remains in the normal flow. */
+    header{position:static}
+    .nav-inner{flex-wrap:wrap}
+    .menu-toggle{display:none}
+    header nav{width:100%}
+    header nav ul{position:static;transform:none;opacity:1;visibility:visible;pointer-events:auto;flex-flow:row wrap;gap:8px 16px;background:transparent;padding:12px 0 0}
+    header nav ul a{display:inline-flex;align-items:center;min-height:44px}
+    .hero{padding:75px 0 85px}
+    .js-enabled header{position:fixed}
+    .js-enabled .nav-inner{flex-wrap:nowrap}
+    .js-enabled .menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto}
+    .js-enabled header nav{width:0}
+    .js-enabled header nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;gap:4px;background:var(--navy-dark);padding:12px 24px 20px;max-height:calc(100vh - 88px);max-height:calc(100dvh - 88px);overflow-y:auto;transform:translateY(-8px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .2s,opacity .2s,visibility .2s}
+    .js-enabled header nav ul.open{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto}
+    .js-enabled .hero{padding:145px 0 85px}
+  }
+  @media(max-width:640px){
+    .hero h1{font-size:clamp(24px,7.7vw,32px)}
+    .js-enabled .hero{padding:110px 0 85px}
+  }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -291,7 +317,7 @@
 <section class="hero" id="top">
   <div class="container">
     <span class="eyebrow">FUJI SURF JOURNAL</span>
-    <h1>富士サーフの釣りを、<br><span>一投ずつ</span>考える。</h1>
+    <h1><span class="hero-first">富士サーフの釣りを、</span><br><span>一投ずつ</span>考える。</h1>
     <p class="hero-sub">静岡・富士サーフを中心に、ヒラメやシーバスを狙う釣行の記録。実際の釣果、ルアーの使い分け、海況の確認先をまとめています。釣れた日も、釣れなかった日も。</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#logs">最新の釣行記録を見る</a>
@@ -342,7 +368,7 @@
     <h2 class="section-title">出発前に見る海況・安全情報</h2>
     <p class="section-sub">最新情報は次の公式サービスで確認してください。このページはリアルタイムの波高・潮位・警報を表示するものではありません。</p>
     <div class="source-grid">
-      <a class="source-card" href="https://www.jma.go.jp/bosai/warning/" target="_blank" rel="noopener"><strong>気象庁｜警報・注意報 ↗</strong><span>静岡県東部の最新の警報・注意報を確認</span></a>
+      <a class="source-card" href="https://www.jma.go.jp/bosai/warning/" target="_blank" rel="noopener"><strong>気象庁｜警報・注意報 ↗</strong><span>地域を静岡県東部などに選択して最新の警報・注意報を確認</span></a>
       <a class="source-card" href="https://www.data.jma.go.jp/waveinf/tile/jp/index_guid.html" target="_blank" rel="noopener"><strong>気象庁｜沿岸波浪実況・予想図 ↗</strong><span>波高・周期の広域モデル。目の前の砂浜の実測とは異なります。</span></a>
       <a class="source-card" href="https://sipos.pref.shizuoka.jp/smartphone/" target="_blank" rel="noopener"><strong>静岡県｜SIPOS-RADAR ↗</strong><span>波浪・気象情報。観測地点名と更新時刻を確認。</span></a>
       <a class="source-card" href="https://www1.kaiho.mlit.go.jp/KAN3/kaisyo/kaikyo/suisan/index.cgi" target="_blank" rel="noopener"><strong>海上保安庁｜潮汐推算 ↗</strong><span>田子の浦の潮位を選択。推算値は沿岸流の観測値ではありません。</span></a>
@@ -389,10 +415,20 @@
 <script>
 const toggle=document.getElementById('menuToggle');
 const navList=document.getElementById('navList');
-function setMenu(open){navList.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く')}
-toggle.addEventListener('click',()=>setMenu(!navList.classList.contains('open')));
+function setMenu(open){
+  navList.classList.toggle('open',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
+}
+function menuOpen(){return navList.classList.contains('open')}
+function closeOutside(e){if(menuOpen()&&!navList.contains(e.target)&&!toggle.contains(e.target))setMenu(false)}
+toggle.addEventListener('click',()=>setMenu(!menuOpen()));
 navList.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navList.classList.contains('open')){setMenu(false);toggle.focus()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuOpen()){setMenu(false);toggle.focus()}});
+document.addEventListener('pointerdown',closeOutside);
+document.addEventListener('focusin',closeOutside);
+window.addEventListener('resize',()=>{if(window.innerWidth>860&&menuOpen())setMenu(false)});
+document.documentElement.classList.add('js-enabled');
 </script>
 </body>
 </html>
