@@ -36,6 +36,37 @@ dd{margin:0}
 .button.secondary{color:var(--navy);background:#fff;border:1px solid var(--navy)}
 footer{font-size:13px}
 @media(max-width:400px){main{padding:20px 12px 40px}article{padding:20px 16px}.summary{padding:14px}.summary dl{grid-template-columns:70px minmax(0,1fr)}}
+
+/* Visual digest: captions remain normal HTML and convey the facts without images. */
+.visual-intro{margin:24px 0 26px}
+.visual-intro h2{margin:0 0 8px}
+.visual-intro .intro-caption{font-size:13px;color:#435760;margin-bottom:14px}
+.visual-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.visual-cards li{min-width:0;border:1px solid #d9e3e1;border-radius:12px;background:#f4f8f7;overflow:hidden}
+.visual-cards figure{margin:0}
+.visual-cards svg{display:block;width:100%;height:auto}
+.visual-cards figcaption{padding:12px;font-size:14px;line-height:1.65}
+.visual-cards figcaption strong{display:block;color:#0b3556;font-size:18px;line-height:1.4;margin:3px 0 6px}
+.visual-cards .step{display:inline-block;font-size:12px;font-weight:800;background:#18655c;color:#fff;border-radius:999px;padding:2px 8px}
+.visual-cards .step.caution{background:#8d422b}
+.visual-cards .step.plan{background:#0b3556}
+.visual-cards .detail-text{display:block}
+.quick-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 18px}
+.quick-facts div{padding:12px 8px;border-radius:10px;background:#f5efe3;text-align:center;min-width:0}
+.quick-facts strong{display:block;color:#0b3556;font-size:20px;line-height:1.3}
+.quick-facts small{display:block;color:#425460;font-size:12px;line-height:1.5;margin-top:5px}
+.detail-block{margin:24px 0;border:1px solid #e5ddcd;border-radius:12px;overflow:hidden}
+.detail-block summary{cursor:pointer;min-height:44px;line-height:1.5;padding:14px 18px;color:#0b3556;font-weight:800;background:#f5efe3}
+.detail-block summary:focus-visible{outline:3px solid #b3452d;outline-offset:-4px}
+.detail-block .details-pad{padding:12px 18px 18px}
+.detail-block .details-pad h2:first-child{margin-top:12px}
+.note{margin:16px 0}
+@media(max-width:630px){.visual-cards{grid-template-columns:1fr}
+.visual-cards figure{display:grid;grid-template-columns:minmax(100px,39%) minmax(0,1fr);align-items:center}
+.visual-cards svg{width:100%}.visual-cards figcaption{padding:10px 10px 10px 0}
+.visual-cards figcaption strong{font-size:17px}.visual-cards .detail-text{font-size:13px}
+.quick-facts strong{font-size:17px}}
+@media(max-width:350px){.quick-facts{grid-template-columns:1fr}.quick-facts div{text-align:left}}
 </style>
 </head>
 <body>
@@ -45,7 +76,13 @@ footer{font-size:13px}
 <article>
 <span class="eyebrow">実釣記録　<time datetime="2026-12-13">2026年12月13日</time></span>
 <h1>富士サーフ、ようやく<span class="word">ヒラメ45cm</span>。<span class="word">手前</span>で食った冬の1匹</h1>
-<p class="lead">12月13日、富士サーフでようやく45cmのヒラメが釣れました。時刻は朝7時半ごろ。波も風もほぼない状況でした。ヒットしたのは、ビーチウォーカー ハウル27gをただ巻きしている途中の手前です。</p>
+<p class="lead">波風がほぼない冬の朝。ハウル27gのただ巻きで、手前から45cmのヒラメが釣れました。</p>
+<section class="visual-intro" aria-label="図解の要点"><h2>45cmヒラメの釣行を3コマで</h2>
+<p class="intro-caption">図は理解のためのイメージです。写真・地形・水深の測定結果ではありません。</p>
+<ol class="visual-cards"><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#e8efec"/><path d="M0 132h320" stroke="#c6b189" stroke-width="12"/><path d="M31 77q47-50 135-34 61 10 86 38l38-27-6 65-36-24q-64 42-132 24T31 77z" fill="#aa9d80" stroke="#28445b" stroke-width="4" stroke-linejoin="round"/><path d="M53 76q37-28 72-20t60 13m-98 32q32 16 75 11m-6-61 12 8m20 28 30 5" fill="none" stroke="#785f4a" stroke-width="4" stroke-linecap="round"/><g fill="#f4e1b6"><ellipse cx="81" cy="61" rx="6" ry="4"/><ellipse cx="119" cy="78" rx="7" ry="4"/><ellipse cx="154" cy="94" rx="5" ry="4"/><ellipse cx="205" cy="80" rx="6" ry="4"/></g><circle cx="61" cy="75" r="8" fill="#fff7e4" stroke="#28445b" stroke-width="3"/><circle cx="63" cy="73" r="3" fill="#28445b"/><path d="M40 87q9 4 18 0" fill="none" stroke="#28445b" stroke-width="3"/><path d="M31 142h258M31 135v13m258-13v13" stroke="#0b3556" stroke-width="3"/><path d="m31 142 12-6v12zm258 0-12-6v12z" fill="#0b3556"/></svg><figcaption><span class="step">01 釣果</span><strong>45cm・1匹</strong><span class="detail-text">12/13 7時30分ごろ、波風ほぼなし。</span></figcaption></figure></li><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><g fill="#dca45e" stroke="#254b64" stroke-width="4" stroke-linejoin="round"><path d="M52 42q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/><path d="M74 79q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/><path d="M96 116q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/></g><g fill="#254b64"><circle cx="58" cy="49" r="3"/><circle cx="80" cy="86" r="3"/><circle cx="102" cy="123" r="3"/></g><g stroke="#254b64" stroke-width="3" fill="none"><path d="M94 56v16q-12 4-12-8m34 29v16q-12 4-12-8m34 29v16q-12 4-12-8"/></g></svg><figcaption><span class="step">02 誘い方</span><strong>ただ巻きで手前</strong><span class="detail-text">ハウル27gを使用。距離・水深は未測定。</span></figcaption></figure></li><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><path d="M43 117 263 47" stroke="#254b64" stroke-width="7" stroke-linecap="round"/><path d="m43 117 60-19" stroke="#c39462" stroke-width="16" stroke-linecap="round"/><path d="M263 47q20-12 27 6" fill="none" stroke="#254b64" stroke-width="4"/><g stroke="#254b64" fill="none" stroke-width="4"><path d="m113 95 4 18 18-6-6-17"/><circle cx="123" cy="107" r="14"/><path d="m172 77 5 15m41-32 4 13m36-26 3 10"/></g></svg><figcaption><span class="step plan">03 使用感</span><strong>新しいロッド</strong><span class="detail-text">26ルナミス S100Mで感度と曲がり方の違いを感じた。</span></figcaption></figure></li></ol></section>
+<div class="quick-facts" aria-label="要点"><div><strong>7:30ごろ</strong><small>ヒット時刻</small></div><div><strong>27g</strong><small>ハウル</small></div><div><strong>45cm</strong><small>ヒラメ</small></div></div>
+<div class="note"><strong>安全を優先：</strong> 波足が長い日や暗くて足元・退避経路が分からない日は無理に釣行しません。ライフジャケットを着用し、出発前は<a href="../index.html#sea">公式海況・安全情報</a>から警報・注意報や現地の規制も確認してください。</div>
+<details class="detail-block"><summary>使用感・その後の釣行・次の検証を読む</summary><div class="details-pad">
 <div class="summary" aria-label="釣果の概要"><dl>
 <dt>釣果</dt><dd>ヒラメ1匹（45cm）</dd>
 <dt>時間</dt><dd>7時30分ごろ</dd>
@@ -66,7 +103,7 @@ footer{font-size:13px}
 <li>安全な場所で、底を引きずらずに巻いたときの感触と反応。</li>
 <li>ルアーの重さだけでなく、巻き始め・巻く速さ・波の様子を分けて記録できるか。</li>
 </ul>
-<div class="note"><strong>安全を優先：</strong> 波足が長い日や暗くて足元・退避経路が分からない日は無理に釣行しません。ライフジャケットを着用し、出発前は<a href="../index.html#sea">公式海況・安全情報</a>から警報・注意報や現地の規制も確認してください。</div>
+</div></details>
 <p>今回のヒラメはひとつの実釣結果です。釣れなかった日の記録も合わせて、次の釣りに活かしていきます。</p>
 <div class="link-row"><a class="button" href="https://www.youtube.com/@doragontaro/videos" target="_blank" rel="noopener">YouTubeの釣行動画一覧</a><a class="button secondary" href="../index.html#logs">ほかの釣行記録へ</a></div>
 </article>
