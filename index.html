@@ -297,6 +297,49 @@
     .js-enabled .hero{padding:110px 0 85px}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* Visual overview: illustrations are conceptual, not actual locations or photos. */
+  .hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;text-align:left}
+  .hero-copy{min-width:0}
+  .hero-copy p{margin-left:0;max-width:560px}
+  .hero-copy .hero-actions{justify-content:flex-start}
+  .hero-art{margin:0;min-width:0}
+  .hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 20px rgba(0,0,0,.18))}
+  .hero-art figcaption{font-size:12px;color:#e4edf0;text-align:right;margin-top:6px}
+  .hero .stats-bar{margin-top:36px}
+  .hero .stat .num{color:#ffda99}
+  .log-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+  .log-art{margin:0;background:#dbe8e6}
+  .log-art svg{width:100%;display:block;height:auto}
+  .log-art figcaption{color:#435760;text-align:right;font-size:11px;line-height:1.5;padding:5px 12px}
+  .log-body{padding:20px 24px;display:flex;flex-direction:column;flex:1}
+  .log-body .takeaway{margin-top:auto}
+  .log-card .log-date{margin:0 0 8px}
+  .log-tag{align-self:flex-start}
+  .log-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 10px}
+  .log-facts div{background:#f6f1e7;border-radius:10px;padding:10px;min-width:0;text-align:center}
+  .log-facts strong{display:block;font-size:18px;line-height:1.35;color:var(--navy)}
+  .log-facts span{font-size:12px;color:#405362}
+  .gear-thumb{height:auto;padding:0;background:#dce9e7}
+  .gear-thumb svg{display:block;width:100%;max-height:176px}
+  .safety-guide{display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;align-items:center;padding:16px;background:#f8eee8;border-radius:12px;margin:0 0 26px}
+  .safety-guide svg{width:100%}
+  .safety-guide h3{color:var(--navy);font-size:20px;margin-bottom:5px}
+  .safety-guide p{margin:0;font-size:14px}
+  @media(max-width:860px){.hero-layout{grid-template-columns:1fr;gap:22px;text-align:center}
+    .hero-copy p{margin-left:auto}.hero-copy .hero-actions{justify-content:center}
+    .hero-art{max-width:520px;margin:0 auto}.hero-art figcaption{text-align:center}
+    .log-card{display:grid;grid-template-columns:minmax(100px,35%) minmax(0,1fr)}
+    .log-art{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+    .log-art figcaption{text-align:center;padding:5px 6px}
+    .log-body{padding:16px 18px}}
+  @media(max-width:520px){.hero-layout{gap:16px}.hero-art{max-width:350px}
+    .hero .hero-sub{font-size:15px;margin-bottom:16px}.hero .stats-bar{margin-top:24px}
+    .hero{padding-bottom:68px}.js-enabled .hero{padding-bottom:68px}
+    .log-card{display:flex}.log-art svg{max-height:168px}.log-body{padding:16px 18px}
+    .log-card .takeaway{margin-top:10px}
+    .section-sub{margin-bottom:22px}.safety-guide{grid-template-columns:100px minmax(0,1fr);gap:12px;padding:12px}.safety-guide h3{font-size:16px}}
+
 </style>
 </head>
 <body>
@@ -316,13 +359,15 @@
 <main>
 <section class="hero" id="top">
   <div class="container">
+    <div class="hero-layout"><div class="hero-copy">
     <span class="eyebrow">FUJI SURF JOURNAL</span>
     <h1><span class="hero-first">富士サーフの釣りを、</span><br><span>一投ずつ</span>考える。</h1>
-    <p class="hero-sub">静岡・富士サーフを中心に、ヒラメやシーバスを狙う釣行の記録。実際の釣果、ルアーの使い分け、海況の確認先をまとめています。釣れた日も、釣れなかった日も。</p>
+    <p class="hero-sub">ヒラメ・シーバスの実釣記録。釣果、ルアー、海況を図解で振り返り、次の一投へ。</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#logs">最新の釣行記録を見る</a>
       <a class="btn btn-outline" href="#sea">海況・安全情報</a>
     </div>
+    </div><figure class="hero-art"><svg viewBox="0 0 640 385" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="640" height="385" rx="22" fill="#d8e6e8"/><circle cx="502" cy="94" r="54" fill="#f6bd74"/><path d="M19 219 218 54 425 219z" fill="#a1bfc5"/><path d="M174 91 218 54 273 99l-35-8-19 17-16-20z" fill="#fff9ed"/><path d="M0 210c87-14 177 17 271 0S482 183 640 210v175H0z" fill="#72a7b1"/><path d="M0 256c90-34 162 11 251 4s174-49 389-17v142H0z" fill="#2f788c"/><path d="M0 295c150 18 245-33 390-14s182 26 250 16v88H0z" fill="#183f5a"/><path d="M0 326c99-18 151 25 250 17 106-10 173-26 390-17" fill="none" stroke="#ecf4ed" stroke-width="9" stroke-linecap="round"/><path d="M0 347c96 0 208 20 318 12l322-20v46H0z" fill="#dcbf91"/><g stroke="#0b3556" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="m510 297-8 33-16 24m16-24 21 24" fill="none"/><path d="m522 273 28-16" fill="none"/><path d="M486 299 493 253Q510 244 527 264l-4 35z" fill="#eaa85d"/><circle cx="508" cy="237" r="16" fill="#f6d4a8"/><path d="M489 231q17-23 38 2l10 6-45-5" fill="#0b3556"/><path d="m544 255 59-72" fill="none"/><path d="M603 183Q630 176 630 239" stroke="#f9f0dc" stroke-width="2" fill="none"/></g><path d="M22 370h90m-57-15h80m289 17h70" stroke="#b89565" stroke-width="4" opacity=".7" stroke-linecap="round"/></svg><figcaption>富士サーフをイメージしたイラスト（実際の地形ではありません）</figcaption></figure></div>
     <div class="stats-bar" aria-label="掲載情報">
       <div class="stat"><div class="num">45cm</div><div class="label">12月13日 確認釣果・ヒラメ</div></div>
       <div class="stat"><div class="num">14/21/27g</div><div class="label">実釣で使ったワーム重量</div></div>
@@ -337,28 +382,37 @@
     <p class="section-sub">本人の釣行メモから選んだ記録です。地形や波の感触は現地での観察で、水深や流速の測定値ではありません。安全・環境保全のため詳細な立ち位置は掲載していません。</p>
     <div class="log-grid">
       <article class="log-card" id="log-20261228">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 47h320v113H0z" fill="#77b2bb"/><path d="M0 77q70 8 114-2t98 4 108-4" fill="none" stroke="#fff7eb" stroke-width="5"/><path d="M0 109q105 2 180 16t140 3v32H0z" fill="#c8a77b"/><path d="m45 130 11-17 22-1 9 19zm103 10 19-22 23 4 7 18zm99-5 12-24 29 4 17 20z" fill="#72858b" stroke="#28445b" stroke-width="2"/><path d="m19 96 65 5 65 4 68-3 66-6" fill="none" stroke="#ffefc8" stroke-width="4" stroke-dasharray="8 7"/><circle cx="218" cy="104" r="8" fill="#e5aa5b" stroke="#28445b" stroke-width="3"/><path d="m226 104 18-7 12 9-13 5z" fill="#f7e3b9" stroke="#28445b" stroke-width="2"/></svg><figcaption>石と波足のイメージ図</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-28">2026年12月28日</time></p>
         <span class="log-tag none">釣果なし</span>
         <h3>冬の早朝、手前の底を無理に探らない</h3>
+        <div class="log-facts"><div><strong>21g</strong><span>使用重量</span></div><div><strong>アタリなし</strong><span>実釣結果</span></div></div>
         <p>04:30〜07:00。ハウル21gを使用。波は見た目には高くなかったものの、波足が長く、着底も普段より分かりにくい状況でした。手前に大きな石が多くあり、アタリはありませんでした。</p>
         <p class="takeaway"><strong>次の検証：</strong>安全な場所と条件で、底を引きずらないレンジを試す。石の分布や水深は未測定です。</p>
         <p><a href="articles/2026-12-30-winter-surf-snags.html" style="color:#0b3556;text-decoration:underline;font-weight:bold">12月の根掛かりとルアーの使い分けを読む →</a></p>
+      </div>
       </article>
       <article class="log-card" id="log-20261216">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 40h320v120H0z" fill="#6daebb"/><path d="M0 117q52-10 98-4t96 1 126 2v44H0z" fill="#d7ba8b"/><path d="m191 137 13-35 32-12 24 12 16 35z" fill="#738e95" stroke="#28445b" stroke-width="4"/><path d="M38 57q100-17 169 52" fill="none" stroke="#fff9e7" stroke-width="4" stroke-linecap="round"/><path d="M200 103q16-8 26 2l-16 9-12 0z" fill="#d9a14a" stroke="#29455a" stroke-width="3"/><path d="m210 113 8 14 11-8" fill="none" stroke="#28445b" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="47" r="23" fill="#fff9ed" stroke="#b3452d" stroke-width="4"/><path d="m258 37 20 20m0-20-20 20" stroke="#b3452d" stroke-width="5" stroke-linecap="round"/></svg><figcaption>根掛かりのイメージ図</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-16">2026年12月16日</time>・<time datetime="2026-12-17">17日</time></p>
         <span class="log-tag none">釣果なし</span>
         <h3>14gと27g、底の感触は同じではなかった</h3>
+        <div class="log-facts"><div><strong>14g</strong><span>2日でロスト</span></div><div><strong>27g</strong><span>早く底擦り（16日）</span></div></div>
         <p>16日は波風が穏やかで、27gは14gより巻き途中に底を擦る感触が早く出ました。移動後に14gを根掛かりで失い、翌日も同じ周辺でロストしました。</p>
         <p class="takeaway"><strong>確認したいこと：</strong>別地点・別条件の観察を一つの比較実験とは扱わない。根掛かりが続く場所での再試験は避けます。</p>
+      </div>
       </article>
       <article class="log-card" id="log-20261213">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#e8efec"/><path d="M0 132h320" stroke="#c6b189" stroke-width="12"/><path d="M31 77q47-50 135-34 61 10 86 38l38-27-6 65-36-24q-64 42-132 24T31 77z" fill="#aa9d80" stroke="#28445b" stroke-width="4" stroke-linejoin="round"/><path d="M53 76q37-28 72-20t60 13m-98 32q32 16 75 11m-6-61 12 8m20 28 30 5" fill="none" stroke="#785f4a" stroke-width="4" stroke-linecap="round"/><g fill="#f4e1b6"><ellipse cx="81" cy="61" rx="6" ry="4"/><ellipse cx="119" cy="78" rx="7" ry="4"/><ellipse cx="154" cy="94" rx="5" ry="4"/><ellipse cx="205" cy="80" rx="6" ry="4"/></g><circle cx="61" cy="75" r="8" fill="#fff7e4" stroke="#28445b" stroke-width="3"/><circle cx="63" cy="73" r="3" fill="#28445b"/><path d="M40 87q9 4 18 0" fill="none" stroke="#28445b" stroke-width="3"/><path d="M31 142h258M31 135v13m258-13v13" stroke="#0b3556" stroke-width="3"/><path d="m31 142 12-6v12zm258 0-12-6v12z" fill="#0b3556"/></svg><figcaption>ヒラメのイラスト（実際の写真ではありません）</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-13">2026年12月13日</time></p>
         <span class="log-tag">ヒラメ 45cm</span>
         <h3>ハウル27g、手前でヒットしたヒラメ</h3>
+        <div class="log-facts"><div><strong>45cm</strong><span>確認釣果</span></div><div><strong>27g</strong><span>使用重量</span></div></div>
         <p>7:30ごろ、波風はほぼなく、ビーチウォーカー ハウル27gのただ巻きで手前を通してヒット。新しいルナミス S100Mを使用しました。</p>
         <p class="takeaway"><strong>記録から分かったこと：</strong>一匹の実績です。日の出前の時間帯や別の海況でも同じ釣り方が通用するかは、今後の検証課題です。</p>
         <p><a href="articles/2026-12-13-hirame-45cm.html" style="color:#0b3556;text-decoration:underline;font-weight:bold">45cmヒラメの釣行記事を読む →</a></p>
         <p><a href="https://www.youtube.com/@doragontaro/videos" target="_blank" rel="noopener" style="color:#0b3556;text-decoration:underline;font-weight:bold">YouTubeの釣行動画一覧 →</a></p>
+      </div>
       </article>
     </div>
   </div>
@@ -368,6 +422,7 @@
     <span class="eyebrow">BEFORE YOU GO</span>
     <h2 class="section-title">出発前に見る海況・安全情報</h2>
     <p class="section-sub">最新情報は次の公式サービスで確認してください。このページはリアルタイムの波高・潮位・警報を表示するものではありません。</p>
+    <div class="safety-guide"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><path d="M0 66q40-23 85 0t85 0q40-22 78 0t72 0v94H0z" fill="#69a8b8"/><path d="M0 91q48-26 85 0t85 0q40-22 78 0t72 0" fill="none" stroke="#fff8eb" stroke-width="8"/><path d="M0 124q90-12 160 10t160-3v29H0z" fill="#d6bc93"/><circle cx="256" cy="40" r="22" fill="#fff8eb" stroke="#b3452d" stroke-width="4"/><path d="M256 29v15m0 8v2" stroke="#b3452d" stroke-width="5" stroke-linecap="round"/></svg><div><h3>波が小さく見えても油断しない。</h3><p>警報・注意報、波足、足元・退避経路を確認。安全が判断できなければ釣行を見送ります。</p></div></div>
     <div class="source-grid">
       <a class="source-card" href="https://www.jma.go.jp/bosai/warning/" target="_blank" rel="noopener"><strong>気象庁｜警報・注意報 ↗</strong><span>地域を静岡県東部などに選択して最新の警報・注意報を確認</span></a>
       <a class="source-card" href="https://www.data.jma.go.jp/waveinf/tile/jp/index_guid.html" target="_blank" rel="noopener"><strong>気象庁｜沿岸波浪実況・予想図 ↗</strong><span>波高・周期の広域モデル。目の前の砂浜の実測とは異なります。</span></a>
@@ -385,9 +440,9 @@
     <h2 class="section-title">実際に使っているタックル</h2>
     <p class="section-sub">富士サーフでの個人の実釣記録です。使用感は本人の感想で、釣果や耐久性を保証するものではありません。</p>
     <div class="gear-grid">
-      <article class="gear-card"><div class="gear-thumb">ROD</div><div class="gear-body"><div class="gear-tag">ロッド</div><h3>シマノ 26 ルナミス S100M</h3><p>旧ディアルーナから交換。初回釣行で感度の向上と、掛けた後の曲がり方の違いを感じました。飛距離は体感では同程度でした。</p></div></article>
-      <article class="gear-card"><div class="gear-thumb">REEL</div><div class="gear-body"><div class="gear-tag">リール</div><h3>シマノ 24 ツインパワー 4000XG</h3><p>サーフ釣行で使用しているスピニングリール。使用後の手入れや巻き感も記録していきます。</p></div></article>
-      <article class="gear-card"><div class="gear-thumb">LURE</div><div class="gear-body"><div class="gear-tag">ワーム</div><h3>ビーチウォーカー ハウル 14g・21g・27g</h3><p>27gで45cmヒラメの実績あり。重量の違いによる底の感触と巻き方は、場所や海況も分けて検証します。</p></div></article>
+      <article class="gear-card"><div class="gear-thumb"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><path d="M43 117 263 47" stroke="#254b64" stroke-width="7" stroke-linecap="round"/><path d="m43 117 60-19" stroke="#c39462" stroke-width="16" stroke-linecap="round"/><path d="M263 47q20-12 27 6" fill="none" stroke="#254b64" stroke-width="4"/><g stroke="#254b64" fill="none" stroke-width="4"><path d="m113 95 4 18 18-6-6-17"/><circle cx="123" cy="107" r="14"/><path d="m172 77 5 15m41-32 4 13m36-26 3 10"/></g></svg></div><div class="gear-body"><div class="gear-tag">ロッド</div><h3>シマノ 26 ルナミス S100M</h3><p>旧ディアルーナから交換。初回釣行で感度の向上と、掛けた後の曲がり方の違いを感じました。飛距離は体感では同程度でした。</p></div></article>
+      <article class="gear-card"><div class="gear-thumb"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><g stroke="#254b64" stroke-width="5" stroke-linejoin="round"><path d="m149 34 15 22 28 3-4 16-50-7-7-30z" fill="#c8b08c"/><path d="M126 63q-36 54 26 74l28-12 16-48z" fill="#6d858d"/><ellipse cx="188" cy="69" rx="27" ry="36" fill="#b7c5c6"/><path d="M171 47h34m-36 12h36m-36 12h36m-34 12h34" stroke="#254b64" stroke-width="3"/><path d="M154 110 112 95 98 113" fill="none"/><ellipse cx="96" cy="116" rx="16" ry="8" fill="#c8b08c"/></g></svg></div><div class="gear-body"><div class="gear-tag">リール</div><h3>シマノ 24 ツインパワー 4000XG</h3><p>サーフ釣行で使用しているスピニングリール。使用後の手入れや巻き感も記録していきます。</p></div></article>
+      <article class="gear-card"><div class="gear-thumb"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dce9e7"/><g fill="#dca45e" stroke="#254b64" stroke-width="4" stroke-linejoin="round"><path d="M52 42q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/><path d="M74 79q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/><path d="M96 116q26-8 52 3l39-10-8 16 20 11-52-4q-26 16-51-3z"/></g><g fill="#254b64"><circle cx="58" cy="49" r="3"/><circle cx="80" cy="86" r="3"/><circle cx="102" cy="123" r="3"/></g><g stroke="#254b64" stroke-width="3" fill="none"><path d="M94 56v16q-12 4-12-8m34 29v16q-12 4-12-8m34 29v16q-12 4-12-8"/></g></svg></div><div class="gear-body"><div class="gear-tag">ワーム</div><h3>ビーチウォーカー ハウル 14g・21g・27g</h3><p>27gで45cmヒラメの実績あり。重量の違いによる底の感触と巻き方は、場所や海況も分けて検証します。</p></div></article>
     </div>
   </div>
 </section>
