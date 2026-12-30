@@ -68,3 +68,8 @@
 ### 12/30 13時 再試験と検証配信準備
 - 対象 `724504fa0a967a04672f6d80fa7312a0a65bd6f5`。4幅でロスト日付1行、12/28注記欠けなし、3件12px、海況見出しの安全情報分断なし、記事カード2件クリック/Enter、フォーカス枠#e9a54d、横はみ出し・コンソールエラーなし、外部通信試行なし。768px注記の通常折り返し2箇所は残るが必須問題なし。旧90項目全数は再実行していない。
 - 検証配信用ZIPを3ページ＋_headersの4ファイルのみで作成。HTML noindex追加箇所を除き元Git blob SHA 3/3一致、元ページの広告/GA参照なし、CRC正常。22,093 bytes、SHA256 `ebf6d7ae90ba6adbf3a3699bd38001d606d5bfde15d0bdb5251d80bc4d8017db`。既存noindex検証Workerの更新対象、本番未変更・配信未実施。
+
+### 2026-12-30 15:01 JST 図解版の検証配信更新
+- 既存検証Worker `doragontaro-fishing-preview` の静的ファイルを同じURLのまま差し替え。版 `153dd4f6` が 100% Ready（15:01:24 JST）、旧版 `b4418ea6` は履歴に保持。追加契約、DNS、既存他Worker、本番ブランチの変更なし。既存の静的無料配信を利用。
+- 配信時の設定：Assets directory `/`、HTML handling `auto-trailing-slash`、Not found handling `none`。4ファイルをアップロード画面で確認。
+- 配信後のChrome実画面：再読み込みでトップ4 figure/8 SVG、変更済ロスト・点線注記、noindex, follow、横はみ出しなしを確認。冬記事と45cm記事は各3図、details1件、クリックによる本文開閉、記事間移動・トップ復帰、各ページnoindex、見切れなしを確認。HTTPヘッダー/実機/Safariは未検証。正式公開URL設定・本番公開・SNSへのリンク拡散は未実施。
