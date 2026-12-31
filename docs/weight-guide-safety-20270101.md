@@ -1,0 +1,2 @@
+# Weight guide safety follow-up
+Independent QA aca0a8e: regression 90/90, four widths and links, min contrast 5.98, external attempts 0. Required: explicitly stop with long wave run-up even when visible. Revised path step 1 and 3 with safety and protective measures; clarify 14/21g observations and neutralize 27g emphasis, shorten heading and intro, maintain all existing links. Exact candidate requires targeted re-test; no deployment.
