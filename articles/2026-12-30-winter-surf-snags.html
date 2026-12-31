@@ -67,6 +67,29 @@ footer{font-size:13px}
 .visual-cards figcaption strong{font-size:17px}.visual-cards .detail-text{font-size:13px}
 .quick-facts strong{font-size:17px}}
 @media(max-width:350px){.quick-facts{grid-template-columns:1fr}.quick-facts div{text-align:left}}
+
+/* Weight-by-weight field notes; no ranking or estimated sink depth. */
+.weight-guide{margin:28px 0;scroll-margin-top:16px}
+.weight-guide h2{margin:0 0 6px}
+.weight-guide .guide-intro{font-size:14px;color:#435760;margin-bottom:14px}
+.weight-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.weight-cards li{min-width:0;border:1px solid #d9e3e1;background:#f4f8f7;border-radius:12px;padding:14px}
+.weight-cards h3{color:#0b3556;font-size:25px;line-height:1.2;margin:0 0 8px}
+.weight-cards .measure{font-size:12px;color:#435760;line-height:1.4;display:block}
+.weight-cards p{font-size:14px;line-height:1.65;margin:0 0 8px}
+.weight-cards p:last-child{margin:0}
+.weight-cards .tag{font-size:12px;display:inline-block;border-radius:999px;padding:3px 8px;background:#dcece7;color:#164f46;font-weight:800;margin-bottom:8px}
+.weight-cards .tag.caution{background:#f1e2d8;color:#873f2d}
+.next-path{border:1px solid #d9e3e1;border-radius:12px;background:#f5efe3;padding:16px}
+.next-path h3{color:#0b3556;font-size:18px;margin:0 0 10px}
+.next-path ol{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+.next-path li{display:grid;grid-template-columns:27px minmax(0,1fr);gap:10px;align-items:start;background:#fff;border-radius:8px;padding:10px;font-size:14px;line-height:1.65}
+.next-path .path-num{display:flex;align-items:center;justify-content:center;background:#0b3556;color:#fff;border-radius:50%;font-weight:800;width:27px;height:27px}
+.next-path b{color:#0b3556}
+.next-path .no-test{color:#873f2d}
+@media(max-width:630px){.weight-cards{grid-template-columns:1fr}
+.weight-cards li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:start}
+.weight-cards h3{font-size:23px}.weight-cards .measure{font-size:11px}.weight-cards .tag{margin-bottom:5px}}
 </style>
 </head>
 <body>
@@ -82,6 +105,23 @@ footer{font-size:13px}
 <ol class="visual-cards"><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#e8efec"/><path d="M0 132h320" stroke="#c6b189" stroke-width="12"/><path d="M31 77q47-50 135-34 61 10 86 38l38-27-6 65-36-24q-64 42-132 24T31 77z" fill="#aa9d80" stroke="#28445b" stroke-width="4" stroke-linejoin="round"/><path d="M53 76q37-28 72-20t60 13m-98 32q32 16 75 11m-6-61 12 8m20 28 30 5" fill="none" stroke="#785f4a" stroke-width="4" stroke-linecap="round"/><g fill="#f4e1b6"><ellipse cx="81" cy="61" rx="6" ry="4"/><ellipse cx="119" cy="78" rx="7" ry="4"/><ellipse cx="154" cy="94" rx="5" ry="4"/><ellipse cx="205" cy="80" rx="6" ry="4"/></g><circle cx="61" cy="75" r="8" fill="#fff7e4" stroke="#28445b" stroke-width="3"/><circle cx="63" cy="73" r="3" fill="#28445b"/><path d="M40 87q9 4 18 0" fill="none" stroke="#28445b" stroke-width="3"/><path d="M31 142h258M31 135v13m258-13v13" stroke="#0b3556" stroke-width="3"/><path d="m31 142 12-6v12zm258 0-12-6v12z" fill="#0b3556"/></svg><figcaption><span class="step">01 観察</span><strong>27gで45cm</strong><span class="detail-text">12/13、手前のただ巻きでヒラメがヒット。</span></figcaption></figure></li><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 40h320v120H0z" fill="#6daebb"/><path d="M0 117q52-10 98-4t96 1 126 2v44H0z" fill="#d7ba8b"/><path d="m191 137 13-35 32-12 24 12 16 35z" fill="#738e95" stroke="#28445b" stroke-width="4"/><path d="M38 57q100-17 169 52" fill="none" stroke="#fff9e7" stroke-width="4" stroke-linecap="round"/><path d="M200 103q16-8 26 2l-16 9-12 0z" fill="#d9a14a" stroke="#29455a" stroke-width="3"/><path d="m210 113 8 14 11-8" fill="none" stroke="#28445b" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="47" r="23" fill="#fff9ed" stroke="#b3452d" stroke-width="4"/><path d="m258 37 20 20m0-20-20 20" stroke="#b3452d" stroke-width="5" stroke-linecap="round"/></svg><figcaption><span class="step caution">02 観察</span><strong>軽くてもロスト</strong><span class="detail-text">12/16・17は14gを根掛かりで失った。</span></figcaption></figure></li><li><figure><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 47h320v113H0z" fill="#77b2bb"/><path d="M0 77q70 8 114-2t98 4 108-4" fill="none" stroke="#fff7eb" stroke-width="5"/><path d="M0 109q105 2 180 16t140 3v32H0z" fill="#c8a77b"/><path d="m45 130 11-17 22-1 9 19zm103 10 19-22 23 4 7 18zm99-5 12-24 29 4 17 20z" fill="#72858b" stroke="#28445b" stroke-width="2"/><path d="m19 96 65 5 65 4 68-3 66-6" fill="none" stroke="#ffefc8" stroke-width="4" stroke-dasharray="8 7"/><circle cx="218" cy="104" r="8" fill="#e5aa5b" stroke="#28445b" stroke-width="3"/><path d="m226 104 18-7 12 9-13 5z" fill="#f7e3b9" stroke="#28445b" stroke-width="2"/></svg><figcaption><span class="step plan">03 次の検証</span><strong>底を擦らない</strong><span class="detail-text">安全な条件で14gグローをすぐ巻く3投。底擦りが続けば中止。</span></figcaption></figure></li></ol></section>
 <div class="quick-facts" aria-label="要点"><div><strong>14・21・27g</strong><small>実釣で使用</small></div><div><strong>手前</strong><small>ヒット・底の感触</small></div><div><strong>未測定</strong><small>水深・流速</small></div></div>
 <div class="note"><strong>安全が最優先：</strong>波が見た目に小さくても波足が長いことがあります。暗くて足元や波の様子、退避経路が分からない場合や警報・注意報、立入規制などがある場合は無理に釣りをしません。ライフジャケットを着用し、<a href="../index.html#sea">公式の海況・安全情報</a>を出発前に確認してください。潮位予測だけで安全とは判断できません。</div>
+<section class="weight-guide" id="weight-guide" aria-labelledby="weight-guide-heading">
+  <h2 id="weight-guide-heading">14g・21g・27g｜次の一投の考え方</h2>
+  <p class="guide-intro">12月の実釣から整理した比較メモです。同じ場所・海況での試験結果ではありません。重さの優劣、水深や沈む速さを示した表ではありません。</p>
+  <ul class="weight-cards">
+    <li><div><h3>14g</h3><span class="measure">12/16・17・22</span></div><div><span class="tag caution">根掛かりあり</span><p>16・17日にロスト。22日は手前で重みを感じたが、魚かどうかは未確認。</p><p><strong>次：</strong>安全な条件で、着水直後から巻く3投を予定。</p></div></li>
+    <li><div><h3>21g</h3><span class="measure">12/28</span></div><div><span class="tag caution">底の感触が不明瞭</span><p>着底が分かりにくく、手前には大きな石が多かった。アタリなし。</p><p><strong>次：</strong>無理に底を探らず、状況を記録。</p></div></li>
+    <li><div><h3>27g</h3><span class="measure">12/13・16</span></div><div><span class="tag">45cmの実績</span><p>13日にただ巻きで手前のヒラメ。16日は14gより早く底擦りを感じた。</p><p><strong>注意：</strong>条件が違えば同じ結果になるとは限らない。</p></div></li>
+  </ul>
+  <div class="next-path">
+    <h3>次の検証は3ステップ</h3>
+    <ol>
+      <li><span class="path-num" aria-hidden="true">1</span><div><b>まず安全。</b> 波足・足元・退避経路が確認できる日だけ。根掛かりが続いた場所は避ける。<br><strong class="no-test">安全を確かめられないときは釣行しない。</strong></div></li>
+      <li><span class="path-num" aria-hidden="true">2</span><div><b>14gグローで3投。</b> 着水後すぐ巻き始め、巻くペースをそろえる。石が多い、着底感が不明な場合は底を無理に取らず、手持ちの浅いレンジのルアーを検討。</div></li>
+      <li><span class="path-num" aria-hidden="true">3</span><div><b>結果を記録。</b> 底を最初に擦った場所、アタリの有無、ワームのずれ。<strong class="no-test">底擦りが続いたら試験中止。</strong></div></li>
+    </ol>
+  </div>
+</section>
 <details class="detail-block"><summary>詳しい釣行記録・考察・検証手順を読む</summary><div class="details-pad">
 <div class="summary"><dl>
 <dt>対象</dt><dd>富士サーフのヒラメ・シーバス狙い</dd>
