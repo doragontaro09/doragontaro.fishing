@@ -340,6 +340,17 @@
     .log-card .takeaway{margin-top:10px}
     .section-sub{margin-bottom:22px}.safety-guide{grid-template-columns:100px minmax(0,1fr);gap:12px;padding:12px}.safety-guide h3{font-size:16px}}
 
+  /* Local, single-condition filter. No JS: controls hidden, every log stays visible. */
+  .log-filter[hidden],.log-card[hidden],.log-empty[hidden]{display:none!important}
+  .log-filter{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;margin:0 0 20px;padding:14px 16px;background:#fff;border:1px solid #e5ddcd;border-radius:12px}
+  .log-filter-field{display:flex;flex:0 1 340px;min-width:0;flex-direction:column;gap:4px}
+  .log-filter label{font-size:14px;font-weight:700;color:var(--navy)}
+  .log-filter select{font:inherit;font-size:16px;min-height:44px;width:100%;padding:8px 12px;border:2px solid #617482;border-radius:8px;color:var(--navy);background:white}
+  .log-filter select:focus-visible{outline:3px solid #0b3556;outline-offset:3px}
+  .log-filter-status{margin:0;font-size:14px;color:#405362;line-height:1.5}
+  .log-empty{color:var(--navy);padding:16px;background:white;border:1px solid #e5ddcd;border-radius:12px}
+  @media(max-width:520px){.log-filter{align-items:stretch;flex-direction:column;gap:10px;padding:12px}.log-filter-field{flex:auto}}
+
 </style>
 </head>
 <body>
@@ -380,8 +391,32 @@
     <span class="eyebrow">FIELD LOG</span>
     <h2 class="section-title">富士サーフの実釣記録</h2>
     <p class="section-sub">本人の釣行メモから選んだ記録です。地形や波の感触は現地での観察で、水深や流速の測定値ではありません。安全・環境保全のため詳細な立ち位置は掲載していません。</p>
-    <div class="log-grid">
-      <article class="log-card" id="log-20261228">
+
+    <div class="log-filter" id="logFilter" hidden>
+      <div class="log-filter-field">
+        <label for="logCondition">条件で絞る</label>
+        <select id="logCondition" aria-controls="logResults">
+          <option value="all">すべての記録</option>
+          <optgroup label="釣果">
+            <option value="catch">釣果あり</option>
+            <option value="no-catch">釣果なし</option>
+          </optgroup>
+          <optgroup label="使用重量">
+            <option value="14g">14g</option>
+            <option value="21g">21g</option>
+            <option value="27g">27g</option>
+          </optgroup>
+          <optgroup label="現地での観察">
+            <option value="calm">波風が穏やか</option>
+            <option value="snag">根掛かり</option>
+            <option value="long-runup">波足が長い</option>
+          </optgroup>
+        </select>
+      </div>
+      <p class="log-filter-status" id="logFilterStatus" role="status" aria-live="polite"></p>
+    </div>
+    <div class="log-grid" id="logResults">
+      <article class="log-card" id="log-20261228" data-log-keys="no-catch 21g long-runup">
         <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 47h320v113H0z" fill="#77b2bb"/><path d="M0 77q70 8 114-2t98 4 108-4" fill="none" stroke="#fff7eb" stroke-width="5"/><path d="M0 109q105 2 180 16t140 3v32H0z" fill="#c8a77b"/><path d="m45 130 11-17 22-1 9 19zm103 10 19-22 23 4 7 18zm99-5 12-24 29 4 17 20z" fill="#72858b" stroke="#28445b" stroke-width="2"/><path d="m19 96 65 5 65 4 68-3 66-6" fill="none" stroke="#ffefc8" stroke-width="4" stroke-dasharray="8 7"/><circle cx="218" cy="104" r="8" fill="#e5aa5b" stroke="#28445b" stroke-width="3"/><path d="m226 104 18-7 12 9-13 5z" fill="#f7e3b9" stroke="#28445b" stroke-width="2"/></svg><figcaption>石と波足の観察・点線は次に試すルアー軌道のイメージ（実測ではありません）</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-28">2026年12月28日</time></p>
         <span class="log-tag none">釣果なし</span>
@@ -393,7 +428,7 @@
         <p><a href="articles/2026-12-30-winter-surf-snags.html#weight-guide" style="color:#0b3556;text-decoration:underline;font-weight:bold">14g・21g・27gの比較と次の検証 →</a></p>
       </div>
       </article>
-      <article class="log-card" id="log-20261216">
+      <article class="log-card" id="log-20261216" data-log-keys="no-catch 14g 27g snag calm">
         <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 40h320v120H0z" fill="#6daebb"/><path d="M0 117q52-10 98-4t96 1 126 2v44H0z" fill="#d7ba8b"/><path d="m191 137 13-35 32-12 24 12 16 35z" fill="#738e95" stroke="#28445b" stroke-width="4"/><path d="M38 57q100-17 169 52" fill="none" stroke="#fff9e7" stroke-width="4" stroke-linecap="round"/><path d="M200 103q16-8 26 2l-16 9-12 0z" fill="#d9a14a" stroke="#29455a" stroke-width="3"/><path d="m210 113 8 14 11-8" fill="none" stroke="#28445b" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="47" r="23" fill="#fff9ed" stroke="#b3452d" stroke-width="4"/><path d="m258 37 20 20m0-20-20 20" stroke="#b3452d" stroke-width="5" stroke-linecap="round"/></svg><figcaption>根掛かりのイメージ図</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-16">2026年12月16日</time>・<time datetime="2026-12-17">17日</time></p>
         <span class="log-tag none">釣果なし</span>
@@ -403,7 +438,7 @@
         <p class="takeaway"><strong>確認したいこと：</strong>別地点・別条件の観察を一つの比較実験とは扱わない。根掛かりが続く場所での再試験は避けます。</p>
       </div>
       </article>
-      <article class="log-card" id="log-20261213">
+      <article class="log-card" id="log-20261213" data-log-keys="catch 27g calm">
         <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#e8efec"/><path d="M0 132h320" stroke="#c6b189" stroke-width="12"/><path d="M31 77q47-50 135-34 61 10 86 38l38-27-6 65-36-24q-64 42-132 24T31 77z" fill="#aa9d80" stroke="#28445b" stroke-width="4" stroke-linejoin="round"/><path d="M53 76q37-28 72-20t60 13m-98 32q32 16 75 11m-6-61 12 8m20 28 30 5" fill="none" stroke="#785f4a" stroke-width="4" stroke-linecap="round"/><g fill="#f4e1b6"><ellipse cx="81" cy="61" rx="6" ry="4"/><ellipse cx="119" cy="78" rx="7" ry="4"/><ellipse cx="154" cy="94" rx="5" ry="4"/><ellipse cx="205" cy="80" rx="6" ry="4"/></g><circle cx="61" cy="75" r="8" fill="#fff7e4" stroke="#28445b" stroke-width="3"/><circle cx="63" cy="73" r="3" fill="#28445b"/><path d="M40 87q9 4 18 0" fill="none" stroke="#28445b" stroke-width="3"/><path d="M31 142h258M31 135v13m258-13v13" stroke="#0b3556" stroke-width="3"/><path d="m31 142 12-6v12zm258 0-12-6v12z" fill="#0b3556"/></svg><figcaption>ヒラメのイラスト（実際の写真ではありません）</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-13">2026年12月13日</time></p>
         <span class="log-tag">ヒラメ 45cm</span>
@@ -416,6 +451,7 @@
       </div>
       </article>
     </div>
+    <p class="log-empty" id="logEmpty" hidden>該当する掲載記録はありません。</p>
   </div>
 </section>
 <section class="safety" id="sea">
@@ -486,6 +522,31 @@ document.addEventListener('pointerdown',closeOutside);
 document.addEventListener('focusin',closeOutside);
 window.addEventListener('resize',()=>{if(window.innerWidth>860&&menuOpen())setMenu(false)});
 document.documentElement.classList.add('js-enabled');
+(function initLogFilter(){
+  const filter=document.getElementById('logFilter');
+  const condition=document.getElementById('logCondition');
+  const results=document.getElementById('logResults');
+  const status=document.getElementById('logFilterStatus');
+  const empty=document.getElementById('logEmpty');
+  if(!filter||!condition||!results||!status||!empty)return;
+  const cards=Array.from(results.querySelectorAll('.log-card'));
+  function apply(){
+    const key=condition.value;
+    let shown=0;
+    cards.forEach(card=>{
+      const keys=(card.getAttribute('data-log-keys')||'').split(/\s+/);
+      card.hidden=key!=='all'&&!keys.includes(key);
+      if(!card.hidden)shown++;
+    });
+    status.textContent=shown+' / '+cards.length+'件表示（16・17日は1件）';
+    empty.hidden=shown!==0;
+  }
+  condition.addEventListener('change',apply);
+  window.addEventListener('pageshow',apply);
+  apply();
+  filter.hidden=false;
+})();
+
 </script>
 </body>
 </html>
