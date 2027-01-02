@@ -248,6 +248,7 @@
   .log-date{font-size:14px;font-weight:700;color:var(--teal)}
   .log-tag{display:inline-block;background:#e8f0ed;color:#18655c;font-size:12px;padding:3px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
   .log-tag.none{background:#eee8e1;color:#685748}
+  .log-tag.observation{background:#e0edf4;color:#244f68}
   .log-card h3{font-size:20px;color:var(--navy);line-height:1.5}
   .log-card p{margin:10px 0;font-size:15px}
   .log-card .takeaway{border-top:1px solid #e5ddcd;padding-top:14px;color:#465766;font-size:14px}
@@ -389,14 +390,17 @@
 <section class="log" id="logs">
   <div class="container">
     <span class="eyebrow">FIELD LOG</span>
-    <h2 class="section-title">富士サーフの実釣記録</h2>
-    <p class="section-sub">本人の釣行メモから選んだ記録です。地形や波の感触は現地での観察で、水深や流速の測定値ではありません。安全・環境保全のため詳細な立ち位置は掲載していません。</p>
+    <h2 class="section-title">富士サーフの実釣・観察記録</h2>
+    <p class="section-sub">本人の釣行・観察メモから選んだ記録です。「観察のみ」は釣果の集計から除外します。地形や波の感触は現地での観察で、水深や流速の測定値ではありません。安全・環境保全のため詳細な立ち位置は掲載していません。</p>
 
     <div class="log-filter" id="logFilter" hidden>
       <div class="log-filter-field">
         <label for="logCondition">条件で絞る</label>
         <select id="logCondition" aria-controls="logResults">
           <option value="all">すべての記録</option>
+          <optgroup label="記録の種類">
+            <option value="observation-only">観察のみ</option>
+          </optgroup>
           <optgroup label="釣果">
             <option value="catch">釣果あり</option>
             <option value="no-catch">釣果なし</option>
@@ -410,6 +414,8 @@
             <option value="calm">波風が穏やか</option>
             <option value="snag">根掛かり</option>
             <option value="long-runup">波足が長い</option>
+            <option value="wind-wave">強い風・風波</option>
+            <option value="uncertain-contact">重みの感触（アタリ未確認）</option>
           </optgroup>
         </select>
       </div>
@@ -428,6 +434,26 @@
         <p><a href="articles/2026-12-30-winter-surf-snags.html#weight-guide" style="color:#0b3556;text-decoration:underline;font-weight:bold">14g・21g・27gの比較と次の検証 →</a></p>
       </div>
       </article>
+      <article class="log-card" id="log-20261225" data-log-keys="observation-only">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 40H320V160H0z" fill="#77b2bb"/><path d="M0 72Q42 82 82 73T160 72M160 72Q203 80 243 73T320 72" stroke="#f9f3e2" stroke-width="5" fill="none"/><path d="M0 116q38-7 76-2t84 5v41H0zM160 116q48-1 87 15t73 10v19H160z" fill="#d7ba8b"/><path d="M160 38v122" stroke="#fff9ed" stroke-width="3" stroke-dasharray="6 6"/><g fill="none" stroke="#254b64" stroke-width="3" stroke-linecap="round"><path d="M52 86v20m-6-7 6 7 6-7M250 86v27m-6-7 6 7 6-7"/></g></svg><figcaption>浅さの感触が異なる場面のイメージ（実測地形ではありません）</figcaption></figure><div class="log-body">
+        <p class="log-date"><time datetime="2026-12-25">2026年12月25日</time></p>
+        <span class="log-tag observation">観察のみ</span>
+        <h3>場所によって違った底の感触</h3>
+        <div class="log-facts"><div><strong>手前が浅い</strong><span>共通した感触</span></div><div><strong>沖の違い</strong><span>深さの体感</span></div></div>
+        <p>東側では浅さが続くように感じ、西側では手前は浅くても沖は深くなるように感じました。立ち位置や水深は特定していません。釣行の有無・釣果を確認した記録ではありません。</p>
+        <p class="takeaway"><strong>確認したいこと：</strong>感じ方の違いだけでは、水深・地形・魚の付き場は判断できません。</p>
+      </div>
+      </article>
+      <article class="log-card" id="log-20261222" data-log-keys="no-catch 14g uncertain-contact">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 52H320V160H0z" fill="#6daebb"/><path d="M0 80q55-7 100 2t110 0 110 0" stroke="#fff9e7" stroke-width="5" fill="none"/><path d="M0 135q92 14 151 0t169-24v49H0z" fill="#d7ba8b"/><path d="M19 60q107-9 194 53" fill="none" stroke="#fff9e7" stroke-width="3" stroke-dasharray="8 6"/><path d="M212 108q18-10 34 1l-22 12-12-5z" fill="#eff3bb" stroke="#254b64" stroke-width="3"/><path d="m250 97 7-10m0 23 12 0" stroke="#254b64" stroke-width="3" stroke-linecap="round"/><circle cx="266" cy="42" r="23" fill="#f9efda" stroke="#254b64" stroke-width="3"/><path d="M259 35q1-9 10-7 10 3 3 11-6 5-6 9m0 7h.1" fill="none" stroke="#254b64" stroke-width="4" stroke-linecap="round"/></svg><figcaption>手前で感じた重みのイメージ（魚の接触・地形は未確認）</figcaption></figure><div class="log-body">
+        <p class="log-date"><time datetime="2026-12-22">2026年12月22日</time></p>
+        <span class="log-tag none">確認釣果なし</span>
+        <h3>14gグロー使用中、手前で重みを感じた</h3>
+        <div class="log-facts"><div><strong>14g</strong><span>ハウル・グロー</span></div><div><strong>5:30ごろ</strong><span>重みを感じた時刻</span></div></div>
+        <p>ビーチウォーカー ハウル14g（グロー）を使用。手前でぐっと重くなるような感触があり、合わせを入れましたが、魚は確認できませんでした。魚のアタリだったか、魚種は何かは分かりません。沖はやや深く、手前はかなり浅いような感触もありましたが、水深は未測定です。</p>
+        <p class="takeaway"><strong>次に確認したいこと：</strong>同じ釣り方で感触が続くか、安全な条件で記録を重ねます。</p>
+      </div>
+      </article>
       <article class="log-card" id="log-20261216" data-log-keys="no-catch 14g 27g snag calm">
         <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 40h320v120H0z" fill="#6daebb"/><path d="M0 117q52-10 98-4t96 1 126 2v44H0z" fill="#d7ba8b"/><path d="m191 137 13-35 32-12 24 12 16 35z" fill="#738e95" stroke="#28445b" stroke-width="4"/><path d="M38 57q100-17 169 52" fill="none" stroke="#fff9e7" stroke-width="4" stroke-linecap="round"/><path d="M200 103q16-8 26 2l-16 9-12 0z" fill="#d9a14a" stroke="#29455a" stroke-width="3"/><path d="m210 113 8 14 11-8" fill="none" stroke="#28445b" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="47" r="23" fill="#fff9ed" stroke="#b3452d" stroke-width="4"/><path d="m258 37 20 20m0-20-20 20" stroke="#b3452d" stroke-width="5" stroke-linecap="round"/></svg><figcaption>根掛かりのイメージ図</figcaption></figure><div class="log-body">
         <p class="log-date"><time datetime="2026-12-16">2026年12月16日</time>・<time datetime="2026-12-17">17日</time></p>
@@ -436,6 +462,16 @@
         <div class="log-facts"><div><strong>14g</strong><span>16・17日にロスト</span></div><div><strong>27g</strong><span>早く底擦り（16日）</span></div></div>
         <p>16日は波風が穏やかで、27gは14gより巻き途中に底を擦る感触が早く出ました。移動後に14gを根掛かりで失い、翌日も同じ周辺でロストしました。</p>
         <p class="takeaway"><strong>確認したいこと：</strong>別地点・別条件の観察を一つの比較実験とは扱わない。根掛かりが続く場所での再試験は避けます。</p>
+      </div>
+      </article>
+      <article class="log-card" id="log-20261215" data-log-keys="no-catch wind-wave">
+        <figure class="log-art"><svg viewBox="0 0 320 160" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="160" rx="13" fill="#dbe8e6"/><path d="M0 65H320V160H0z" fill="#6daebb"/><g fill="none" stroke-linecap="round"><path d="M280 22H177m14-10-14 10 14 10M226 47H98m14-10-14 10 14 10" stroke="#254b64" stroke-width="4"/><path d="M0 86q10-11 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0M0 110q10-11 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" stroke="#fff9ed" stroke-width="4"/></g><path d="M0 139q90-11 160 0t160-2v23H0z" fill="#d7ba8b"/><path d="M235 134 217 93M217 93Q197 69 171 69" fill="none" stroke="#254b64" stroke-width="4" stroke-linecap="round"/><circle cx="165" cy="70" r="4" fill="#f8df9e"/></svg><figcaption>風が強く風波が立つ場面のイメージ</figcaption></figure><div class="log-body">
+        <p class="log-date"><time datetime="2026-12-15">2026年12月15日</time></p>
+        <span class="log-tag none">釣果なし</span>
+        <h3>強い風と風波で飛距離が出にくい日</h3>
+        <div class="log-facts"><div><strong>約1時間</strong><span>釣行時間</span></div><div><strong>反応なし</strong><span>実釣結果</span></div></div>
+        <p>東から西へ吹く風が向かい風になる場面があり、波が高くは見えなくても風波が多い状況でした。ウェッジを使用しましたが、飛距離が出にくく、反応はありませんでした。使用重量は未確認です。</p>
+        <p class="takeaway"><strong>次の検証：</strong>風の強さ・向きと飛距離の体感を、海況が安全な日に分けて記録します。</p>
       </div>
       </article>
       <article class="log-card" id="log-20261213" data-log-keys="catch 27g calm">
@@ -532,13 +568,16 @@ document.documentElement.classList.add('js-enabled');
   const cards=Array.from(results.querySelectorAll('.log-card'));
   function apply(){
     const key=condition.value;
-    let shown=0;
+    let shown=0,observations=0;
     cards.forEach(card=>{
       const keys=(card.getAttribute('data-log-keys')||'').split(/\s+/);
       card.hidden=key!=='all'&&!keys.includes(key);
-      if(!card.hidden)shown++;
+      if(!card.hidden){
+        shown++;
+        if(keys.includes('observation-only'))observations++;
+      }
     });
-    status.textContent=shown+' / '+cards.length+'件表示（16・17日は1件）';
+    status.textContent=shown+' / '+cards.length+'件表示（釣行記録 '+(shown-observations)+'件・観察のみ '+observations+'件。16・17日は1件）';
     empty.hidden=shown!==0;
   }
   condition.addEventListener('change',apply);
